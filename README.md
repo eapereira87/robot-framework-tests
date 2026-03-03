@@ -1,3 +1,5 @@
+![CI](https://github.com/eapereira87/robot-framework-tests/actions/workflows/ci.yml/badge.svg)
+
 # Robot Framework Tests
 
 Suite simples de automação com Robot Framework (API + UI) usando serviços públicos.
