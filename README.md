@@ -1,4 +1,4 @@
-![CI](https://github.com/eapereira87/robot-framework-tests/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/eapereira87/robot-framework-tests/actions/workflows/ci.yml/badge.svg?branch=master)
 
 # Robot Framework Tests
 
